@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slider</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/font.css">
+</head>
+
+<body>
+    <div class="main">
+        <div class="container">
+            <div class="main__inner">
+                <div class="main__left-block">
+                    <div class="description">
+                        <h1 class="description-heading">Completed <br>projects</h1>
+                        <p class="description-paragraph">
+                            Only a small part of the work performed by our company is presented on the site.
+                            For 14 years on in the construction market we have made happy more than 1000 families
+                        </p>
+                    </div>
+                    <div class="info">
+                        <div class="info__unit">
+                            <h2 class="info-heading">City:</h2>
+                            <p class="info-text city"></p>
+                        </div>
+                        <div class="info__unit">
+                            <h2 class="info-heading">Apartment Area:</h2>
+                            <p class="info-text area"></p>
+                        </div>
+                        <div class="info__unit">
+                            <h2 class="info-heading">Repair Time:</h2>
+                            <p class="info-text time"></p>
+                        </div>
+                        <div class="info__unit">
+                            <h2 class="info-heading">Repair Cost:</h2>
+                            <p class="info-text cost"></p>
+                        </div>
+                    </div>
+                    <div class="slider-buttons">
+                        <div class="slider-button prev">
+                            <img src="./img/arrow-left.svg">
+                        </div>
+                        <div class="slider-dots">
+                            <div class="dot"></div>
+                            <div class="dot"></div>
+                            <div class="dot"></div>
+                        </div>
+                        <div class="slider-button next">
+                            <img src="./img/arrow-right.svg">
+                        </div>
+                    </div>
+                </div>
+                <div class="main__right-block">
+                    <ul class="slider-options">
+                        <li class="slider-option">Rostov-on-Don Admiral</li>
+                        <li class="slider-option">Sochi Thieves</li>
+                        <li class="slider-option">Rostov-on-Don Patriotic</li>
+                    </ul>
+                    <div class="slider-image">
+                        <img id="sliderImage">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
